@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arena Solar · Energia solar residencial no interior de SP</title>
+<title>SolarOS · Energia solar residencial no interior de SP</title>
 <meta name="description" id="metaDesc" content="Energia solar pra sua casa no interior de São Paulo. Reduza até 85% da conta de luz, a partir de R$ 7.490 instalado, com atendimento local e financiamento facilitado.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <!-- =========================================================
-  ARENA SOLAR · LP RESIDENCIAL · CIDADE DINÂMICA
+  SOLAROS · LP RESIDENCIAL · CIDADE DINÂMICA
   Uso: lp-residencial.html?cidade=rio-preto | ibitinga | barretos | itapolis
   Sem parâmetro → versão "interior de SP / região".
   Promessa de economia: 85% (padrão). Cálculo honesto (nova = 15% da conta).
@@ -19,16 +19,16 @@
 
 <style>
 :root{
-  --indigo-950:#101240;--indigo-900:#15184f;--indigo-800:#1d2070;--indigo-700:#2a2e9c;
-  --royal:#2547f0;--electric:#1f3cff;--blue-cta:#1e5fe6;--blue-cta-2:#1646c6;
-  --gold:#F5A623;--gold-600:#e8950e;--gold-brown:#b8893a;
-  --cream:#f6efe0;--bg-cream:#faf8f3;--bg-gray:#edeef1;--white:#fff;
-  --ink-900:#1c2050;--ink-blue:#2b30a0;--ink-600:#5a5f73;--ink-400:#9097a8;
-  --hairline:#e5e1d8;--green:#10B981;--red:#DC2626;
+  --indigo-950:#04291e;--indigo-900:#063a2b;--indigo-800:#0a4d39;--indigo-700:#0f6647;
+  --royal:#16a34a;--electric:#22c55e;--blue-cta:#2563eb;--blue-cta-2:#1d4ed8;
+  --gold:#2563eb;--gold-600:#1d4ed8;--gold-brown:#1e40af;
+  --cream:#e9faf2;--bg-cream:#f2fbf7;--bg-gray:#eef3f1;--white:#fff;
+  --ink-900:#0e2c21;--ink-blue:#0a4d39;--ink-600:#4b6157;--ink-400:#90a59b;
+  --hairline:#d7e8e0;--green:#10B981;--red:#DC2626;
   --r-pill:999px;
   --font-head:'Poppins',sans-serif;--font-mono:'JetBrains Mono',monospace;
-  --sh-cta:0 14px 34px rgba(30,95,230,.4);--sh-cta-h:0 18px 40px rgba(30,95,230,.5);
-  --sh-card:0 8px 30px rgba(20,24,80,.08);
+  --sh-cta:0 14px 34px rgba(37,99,235,.4);--sh-cta-h:0 18px 40px rgba(37,99,235,.5);
+  --sh-card:0 8px 30px rgba(6,40,28,.10);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -45,7 +45,7 @@ img{max-width:100%;display:block}
 .btn-primary .txt span{font-size:11px;opacity:.85;font-weight:400;letter-spacing:.04em}
 .pill-badge{display:inline-flex;align-items:center;gap:8px;background:var(--cream);color:var(--gold-brown);font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;padding:7px 16px;border-radius:var(--r-pill)}
 .pill-badge .dot{width:6px;height:6px;border-radius:50%;background:var(--gold)}
-.pill-badge.dark{background:rgba(246,239,224,.12);color:#f2d9a0}
+.pill-badge.dark{background:rgba(246,239,224,.12);color:#bfdbfe}
 .nav{position:absolute;top:0;left:0;right:0;z-index:50;padding:22px 0}
 .nav .row{display:flex;align-items:center;justify-content:space-between;gap:16px}
 .brand{font-family:var(--font-head);font-weight:800;font-size:22px;color:#fff;letter-spacing:.02em}
@@ -58,8 +58,8 @@ img{max-width:100%;display:block}
 .seg-switch a.on{color:var(--indigo-950);background:var(--gold);border-color:var(--gold);font-weight:700}
 @media(max-width:960px){.nav .links{display:none}}
 .hero{position:relative;padding:140px 0 110px;background:radial-gradient(120% 140% at 70% 0%,var(--indigo-700),var(--indigo-900) 55%,var(--indigo-950));color:#fff;overflow:hidden}
-.hero::before{content:"";position:absolute;top:0;right:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(31,60,255,.35),transparent 60%);filter:blur(80px)}
-.hero::after{content:"";position:absolute;bottom:-200px;left:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(245,166,35,.18),transparent 60%);filter:blur(100px)}
+.hero::before{content:"";position:absolute;top:0;right:-200px;width:600px;height:600px;background:radial-gradient(circle,rgba(34,197,94,.35),transparent 60%);filter:blur(80px)}
+.hero::after{content:"";position:absolute;bottom:-200px;left:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(37,99,235,.18),transparent 60%);filter:blur(100px)}
 .hero .row{display:grid;grid-template-columns:1.25fr .85fr;gap:56px;align-items:center;position:relative;z-index:1}
 .hero h1{font-family:var(--font-head);font-weight:800;font-size:clamp(34px,4.7vw,54px);line-height:1.07;letter-spacing:-.02em;margin:18px 0 18px}
 .hero h1 b{color:var(--gold)}
@@ -89,7 +89,7 @@ img{max-width:100%;display:block}
 .bgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .bcard{background:#fff;border:1px solid var(--hairline);border-radius:16px;padding:28px 22px;transition:transform .2s,box-shadow .25s}
 .bcard:hover{transform:translateY(-4px);box-shadow:var(--sh-card)}
-.bcard .ic{width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,var(--royal),var(--electric));display:grid;place-items:center;font-size:26px;margin-bottom:16px;box-shadow:0 8px 20px rgba(37,71,240,.3)}
+.bcard .ic{width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,var(--royal),var(--electric));display:grid;place-items:center;font-size:26px;margin-bottom:16px;box-shadow:0 8px 20px rgba(22,163,74,.3)}
 .bcard h4{font-family:var(--font-head);font-weight:700;font-size:17px;color:var(--ink-900);margin-bottom:8px;line-height:1.2}
 .bcard p{font-size:13.5px;color:var(--ink-600);line-height:1.5}
 @media(max-width:900px){.bgrid{grid-template-columns:1fr 1fr}}
@@ -109,13 +109,13 @@ img{max-width:100%;display:block}
 .problema .point p{font-size:13.5px;color:var(--ink-600);line-height:1.5}
 @media(max-width:900px){.problema .grid{grid-template-columns:1fr;gap:36px}}
 .porque{padding:100px 0;background:linear-gradient(135deg,var(--indigo-700),var(--indigo-900));color:#fff;position:relative;overflow:hidden}
-.porque::before{content:"";position:absolute;top:50%;left:50%;width:1000px;height:1000px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(31,60,255,.15),transparent 65%)}
+.porque::before{content:"";position:absolute;top:50%;left:50%;width:1000px;height:1000px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(34,197,94,.15),transparent 65%)}
 .porque .head{text-align:center;max-width:720px;margin:0 auto 50px;position:relative}
 .porque h2{font-family:var(--font-head);font-weight:800;font-size:clamp(28px,3.6vw,42px);color:#fff;line-height:1.15;margin-bottom:14px;letter-spacing:-.01em}
 .porque h2 b{color:var(--gold)}
 .porque .lead{color:rgba(255,255,255,.75);font-size:17px}
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}
-.tile{background:linear-gradient(160deg,var(--royal),var(--electric));border-radius:14px;padding:28px 20px;text-align:center;box-shadow:0 0 0 1px rgba(120,150,255,.45),0 0 26px rgba(31,60,255,.45);position:relative;overflow:hidden}
+.tile{background:linear-gradient(160deg,var(--royal),var(--electric));border-radius:14px;padding:28px 20px;text-align:center;box-shadow:0 0 0 1px rgba(134,239,172,.45),0 0 26px rgba(34,197,94,.45);position:relative;overflow:hidden}
 .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.12),transparent 40%)}
 .tile .ti{font-size:30px;margin-bottom:12px;color:#fff;display:block;position:relative;z-index:1}
 .tile .tt{color:#fff;font-family:var(--font-head);font-weight:500;font-size:14px;line-height:1.3;position:relative;z-index:1}
@@ -131,7 +131,7 @@ img{max-width:100%;display:block}
 .tcard:hover{transform:translateY(-4px)}
 .tcard .photo{height:160px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-start;justify-content:flex-end;padding:12px}
 .tcard .photo::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),transparent 35%,rgba(0,0,0,.72));pointer-events:none}
-.tcard .tag{position:relative;z-index:2;background:rgba(245,166,35,.95);color:#1a1a1a;font-family:var(--font-mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:5px 11px;border-radius:999px}
+.tcard .tag{position:relative;z-index:2;background:rgba(37,99,235,.95);color:#fff;font-family:var(--font-mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:5px 11px;border-radius:999px}
 .tcard .name-label{position:absolute;bottom:12px;left:14px;right:14px;z-index:2;font-family:var(--font-head);font-weight:700;font-size:15px;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.5);line-height:1.25}
 .tcard .name-label small{display:block;font-weight:400;font-size:12px;color:rgba(255,255,255,.92);margin-top:2px;text-shadow:0 1px 4px rgba(0,0,0,.6)}
 .tcard .body{padding:20px}
@@ -156,7 +156,7 @@ img{max-width:100%;display:block}
 .qa details[open] summary::after{content:"−"}
 .qa details p{margin-top:14px;color:var(--ink-600);font-size:14.5px;line-height:1.65}
 .cta-final{padding:110px 0;background:radial-gradient(120% 140% at 50% 0%,var(--indigo-700),var(--indigo-950));color:#fff;text-align:center;position:relative;overflow:hidden}
-.cta-final::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 50%,rgba(31,60,255,.2),transparent 50%),radial-gradient(circle at 70% 50%,rgba(245,166,35,.12),transparent 50%)}
+.cta-final::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 50%,rgba(34,197,94,.2),transparent 50%),radial-gradient(circle at 70% 50%,rgba(37,99,235,.12),transparent 50%)}
 .cta-final h2{font-family:var(--font-head);font-weight:800;font-size:clamp(32px,5vw,52px);line-height:1.06;letter-spacing:-.02em;margin-bottom:18px;position:relative}
 .cta-final h2 b{color:var(--gold)}
 .cta-final p{color:rgba(255,255,255,.78);font-size:18px;max-width:600px;margin:0 auto 34px;position:relative}
@@ -191,16 +191,16 @@ footer .end a{color:var(--gold)}
 .step h3{font-family:var(--font-head);font-weight:700;font-size:21px;color:var(--ink-900);margin-bottom:6px;letter-spacing:-.01em;line-height:1.25}
 .step .step-sub{font-size:13px;color:var(--ink-600);margin-bottom:20px;line-height:1.5}
 .wizard input[type=text],.wizard input[type=tel]{width:100%;padding:14px 16px;border:1.5px solid #e1e3ee;border-radius:10px;font-family:var(--font-head);font-size:15px;color:var(--ink-900);background:#fff;transition:border-color .15s,box-shadow .15s}
-.wizard input:focus{outline:none;border-color:var(--royal);box-shadow:0 0 0 3px rgba(37,71,240,.15)}
+.wizard input:focus{outline:none;border-color:var(--royal);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
 .wizard input::placeholder{color:#aeb2c4}
 .wizard label.fl{font-size:12px;font-weight:600;color:var(--ink-900);display:block;margin-bottom:6px}
 .wizard .err{color:var(--red);font-size:12.5px;margin-top:8px;display:none}
 .wizard .err.show{display:block}
 .choice-grid{display:grid;gap:12px;margin-bottom:14px}
 .choice{display:flex;gap:14px;align-items:center;padding:15px 18px;border:1.5px solid #e1e3ee;border-radius:12px;cursor:pointer;background:#fff;transition:all .15s;text-align:left;width:100%;font-family:var(--font-head)}
-.choice:hover{border-color:var(--royal);background:rgba(37,71,240,.03);transform:translateY(-1px)}
-.choice.selected{border-color:var(--royal);background:linear-gradient(135deg,rgba(37,71,240,.06),rgba(245,166,35,.04));box-shadow:0 4px 14px rgba(37,71,240,.15)}
-.choice .ic{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--royal),var(--electric));color:#fff;display:grid;place-items:center;font-size:19px;flex-shrink:0;box-shadow:0 4px 12px rgba(37,71,240,.3)}
+.choice:hover{border-color:var(--royal);background:rgba(22,163,74,.03);transform:translateY(-1px)}
+.choice.selected{border-color:var(--royal);background:linear-gradient(135deg,rgba(22,163,74,.06),rgba(37,99,235,.04));box-shadow:0 4px 14px rgba(22,163,74,.15)}
+.choice .ic{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--royal),var(--electric));color:#fff;display:grid;place-items:center;font-size:19px;flex-shrink:0;box-shadow:0 4px 12px rgba(22,163,74,.3)}
 .choice .info .ttl{font-family:var(--font-head);font-weight:600;font-size:14.5px;color:var(--ink-900);line-height:1.2}
 .choice .info .desc{font-size:12.5px;color:var(--ink-600);margin-top:2px;line-height:1.4}
 .wizard-nav{display:flex;gap:10px;margin-top:18px}
@@ -229,7 +229,7 @@ footer .end a{color:var(--gold)}
 .bars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end;height:130px}
 .bar-wrap{display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end}
 .bar-val{font-family:var(--font-mono);font-size:11px;color:var(--ink-900);font-weight:600}
-.bar{background:linear-gradient(180deg,var(--royal),var(--electric));border-radius:8px 8px 0 0;width:100%;box-shadow:0 4px 12px rgba(37,71,240,.3)}
+.bar{background:linear-gradient(180deg,var(--royal),var(--electric));border-radius:8px 8px 0 0;width:100%;box-shadow:0 4px 12px rgba(22,163,74,.3)}
 .bar.b1{height:32%}.bar.b2{height:62%}.bar.b3{height:100%}
 .bar-lbl{font-family:var(--font-mono);font-size:10px;color:var(--ink-600);letter-spacing:.08em;text-transform:uppercase;font-weight:500}
 .btn-whatsapp{width:100%;background:linear-gradient(180deg,#25D366,#1da851);color:#fff;border:none;border-radius:10px;font-family:var(--font-head);font-weight:700;font-size:15px;padding:16px 22px;cursor:pointer;box-shadow:0 14px 34px rgba(37,211,102,.35);transition:all .15s;display:inline-flex;align-items:center;justify-content:center;gap:10px}
@@ -246,10 +246,10 @@ footer .end a{color:var(--gold)}
 <!-- ===== NAV ===== -->
 <nav class="nav">
   <div class="wrap row">
-    <div class="brand">Arena <b>Solar</b></div>
+    <div class="brand">Solar<b>OS</b></div>
     <div class="links">
       <a href="#beneficios">Vantagens</a>
-      <a href="#porque">Por que a Arena</a>
+      <a href="#porque">Por que a SolarOS</a>
       <a href="#cases">Clientes</a>
       <div class="seg-switch">
         <a class="on" id="lnkRes" href="/">Pra sua casa</a>
@@ -265,7 +265,7 @@ footer .end a{color:var(--gold)}
     <div class="text">
       <span class="pill-badge dark"><span class="dot"></span>Energia solar residencial · <span class="c-regiao">interior de SP</span></span>
       <h1>Sua casa em <span class="c-nome">sua cidade</span> gerando a própria energia — e a conta de luz <b>até 85% menor.</b></h1>
-      <p class="lead" id="localAngle">No interior de São Paulo o sol é forte o ano todo — e a sua conta de luz só sobe. A Arena Solar instala energia solar na sua casa com atendimento local, a partir de R$ 7.490, e você para de pagar caro pra distribuidora.</p>
+      <p class="lead" id="localAngle">No interior de São Paulo o sol é forte o ano todo — e a sua conta de luz só sobe. A SolarOS instala energia solar na sua casa com atendimento local, a partir de R$ 7.490, e você para de pagar caro pra distribuidora.</p>
       <div class="actions">
         <button class="btn-primary" onclick="openWizard()">
           <span class="ico">⚡</span>
@@ -304,13 +304,13 @@ footer .end a{color:var(--gold)}
     <div class="head">
       <span class="sec-label" style="justify-content:center">Energia solar pra sua casa</span>
       <h2>O sol do interior trabalhando <b>a seu favor</b></h2>
-      <p class="lead">Em <span class="c-nome">sua cidade</span>, a Arena projeta e instala o sistema certo pro consumo da sua casa — e a economia começa na primeira conta.</p>
+      <p class="lead">Em <span class="c-nome">sua cidade</span>, a SolarOS projeta e instala o sistema certo pro consumo da sua casa — e a economia começa na primeira conta.</p>
     </div>
     <div class="bgrid">
       <div class="bcard"><div class="ic">⚡</div><h4>Até 85% de economia</h4><p>Sua casa gera a própria energia e você reduz drasticamente a conta de luz — todo mês, por mais de 25 anos.</p></div>
       <div class="bcard"><div class="ic">🏠</div><h4>Valoriza seu imóvel</h4><p>Casa com energia solar instalada vale mais e se destaca na hora de vender ou alugar.</p></div>
       <div class="bcard"><div class="ic">💳</div><h4>Cabe no bolso</h4><p>A partir de R$ 7.490 instalado e com financiamento facilitado — em muitos casos a parcela cabe na economia.</p></div>
-      <div class="bcard"><div class="ic">🔧</div><h4>Instala rápido, exige pouco</h4><p>Instalação de qualidade pela equipe da Arena e manutenção baixíssima depois. Você liga e esquece.</p></div>
+      <div class="bcard"><div class="ic">🔧</div><h4>Instala rápido, exige pouco</h4><p>Instalação de qualidade pela equipe da SolarOS e manutenção baixíssima depois. Você liga e esquece.</p></div>
     </div>
   </div>
 </section>
@@ -338,13 +338,13 @@ footer .end a{color:var(--gold)}
   </div>
 </section>
 
-<!-- ===== POR QUE A ARENA ===== -->
+<!-- ===== POR QUE A SOLAROS ===== -->
 <section id="porque" class="porque">
   <div class="wrap">
     <div class="head">
-      <span class="sec-label" style="justify-content:center">Por que a Arena</span>
+      <span class="sec-label" style="justify-content:center">Por que a SolarOS</span>
       <h2>Uma rede solar <b>com gente perto de você</b></h2>
-      <p class="lead">A Arena Solar atende várias cidades do interior paulista com unidade e equipe na sua região — você não fala com call center de fora, fala com quem está em <span class="c-nome">sua cidade</span>.</p>
+      <p class="lead">A SolarOS atende várias cidades do interior paulista com unidade e equipe na sua região — você não fala com call center de fora, fala com quem está em <span class="c-nome">sua cidade</span>.</p>
     </div>
     <div class="tiles">
       <div class="tile"><span class="ti">📍</span><div class="tt">Unidade<b>Na sua região</b></div></div>
@@ -359,7 +359,7 @@ footer .end a{color:var(--gold)}
 <section id="cases" class="depo">
   <div class="wrap">
     <div class="head">
-      <span class="sec-label" style="justify-content:center">Clientes Arena</span>
+      <span class="sec-label" style="justify-content:center">Clientes SolarOS</span>
       <h2>Casas que já <b>geram a própria energia</b></h2>
       <p class="lead">Famílias do interior paulista que pararam de pagar conta cara e hoje têm o sol trabalhando por elas.</p>
     </div>
@@ -370,14 +370,14 @@ footer .end a{color:var(--gold)}
       </div>
       <div class="tcard">
         <div class="photo" style="background:linear-gradient(135deg,#4a7fa5,#1c3a52)"><span class="tag">Residencial</span><div class="name-label">Família [Sobrenome]<small><span class="c-nome">Sua cidade</span>/SP · Fotovoltaico</small></div></div>
-        <div class="body"><div class="econ"><span class="lbl">Economia anual estimada</span><span class="val">R$ [valor]</span></div><div class="specs"><div class="row">Casa com ar-condicionado e ainda economiza</div><div class="row">Telhado virou usina própria</div><div class="row">Atendimento local da Arena</div></div></div>
+        <div class="body"><div class="econ"><span class="lbl">Economia anual estimada</span><span class="val">R$ [valor]</span></div><div class="specs"><div class="row">Casa com ar-condicionado e ainda economiza</div><div class="row">Telhado virou usina própria</div><div class="row">Atendimento local da SolarOS</div></div></div>
       </div>
       <div class="tcard">
         <div class="photo" style="background:linear-gradient(135deg,#8f7b5a,#4d3a1f)"><span class="tag">Residencial</span><div class="name-label">Família [Sobrenome]<small><span class="c-nome">Sua cidade</span>/SP · Fotovoltaico</small></div></div>
         <div class="body"><div class="econ"><span class="lbl">Economia anual estimada</span><span class="val">R$ [valor]</span></div><div class="specs"><div class="row">Saiu do "aluguel" da distribuidora</div><div class="row">Economia limpa por 25+ anos</div><div class="row">Instalação rápida e sem dor de cabeça</div></div></div>
       </div>
     </div>
-    <p class="placeholder-note">⚠️ Cards de exemplo — substituir por clientes reais da Arena em cada cidade (foto + nome autorizado + economia real).</p>
+    <p class="placeholder-note">⚠️ Cards de exemplo — substituir por clientes reais da SolarOS em cada cidade (foto + nome autorizado + economia real).</p>
     <div class="depo-cta">
       <button class="btn-primary" onclick="openWizard()"><span class="ico">⚡</span><span class="txt"><b>Quero economizar na minha casa</b><span>Simulação grátis</span></span></button>
     </div>
@@ -390,10 +390,10 @@ footer .end a{color:var(--gold)}
     <div class="head"><span class="sec-label" style="justify-content:center">FAQ</span><h2>Perguntas <b>frequentes</b></h2></div>
     <div class="qa">
       <details open><summary>Quanto eu economizo de verdade?</summary><p>Um sistema bem dimensionado reduz até 85% da conta de luz. Quanto exatamente depende do consumo da sua casa — por isso a simulação é o primeiro passo. Casas com ar-condicionado e chuveiro elétrico costumam ter o maior ganho.</p></details>
-      <details><summary>A Arena atende em <span class="c-nome">minha cidade</span>?</summary><p>Sim — a Arena Solar tem atendimento em <span class="c-regiao">Rio Preto, Ibitinga, Barretos, Itápolis e região</span>. Você é atendido por gente da sua região, não por call center de fora.</p></details>
+      <details><summary>A SolarOS atende em <span class="c-nome">minha cidade</span>?</summary><p>Sim — a SolarOS tem atendimento em <span class="c-regiao">Rio Preto, Ibitinga, Barretos, Itápolis e região</span>. Você é atendido por gente da sua região, não por call center de fora.</p></details>
       <details><summary>Quanto custa pra começar?</summary><p>Os sistemas residenciais começam a partir de R$ 7.490 instalado, e trabalhamos com financiamento facilitado — em muitos casos a parcela cabe dentro da economia que você já passa a ter na conta. Na simulação a gente te mostra os números do seu caso.</p></details>
       <details><summary>Dá muito trabalho de manutenção?</summary><p>Quase nenhum. O sistema é de baixa manutenção — uma limpeza periódica dos painéis e pronto. É ligar e economizar por mais de 25 anos.</p></details>
-      <details><summary>Quanto tempo demora pra instalar?</summary><p>Depende do tamanho do sistema e da homologação junto à distribuidora (CPFL). Na visita técnica a equipe local da Arena te passa o prazo real do seu caso.</p></details>
+      <details><summary>Quanto tempo demora pra instalar?</summary><p>Depende do tamanho do sistema e da homologação junto à distribuidora (CPFL). Na visita técnica a equipe local da SolarOS te passa o prazo real do seu caso.</p></details>
     </div>
   </div>
 </section>
@@ -402,7 +402,7 @@ footer .end a{color:var(--gold)}
 <section class="cta-final">
   <div class="wrap">
     <h2>Sua próxima conta de luz pode ser<br>a <b>última cara</b> da sua vida.</h2>
-    <p>Faça uma simulação gratuita e veja em minutos quanto a Arena pode economizar na sua casa em <span class="c-nome">sua cidade</span> — sem compromisso.</p>
+    <p>Faça uma simulação gratuita e veja em minutos quanto a SolarOS pode economizar na sua casa em <span class="c-nome">sua cidade</span> — sem compromisso.</p>
     <div class="actions">
       <button class="btn-primary" onclick="openWizard()"><span class="ico">⚡</span><span class="txt"><b>Simular a economia da minha casa</b><span>Grátis · Sem compromisso</span></span></button>
     </div>
@@ -414,15 +414,15 @@ footer .end a{color:var(--gold)}
   <div class="wrap">
     <div class="row">
       <div class="brand-block">
-        <div class="brand">Arena <b>Solar</b></div>
+        <div class="brand">Solar<b>OS</b></div>
         <p>Energia solar residencial e comercial no interior de São Paulo. Atendimento local em <span class="c-regiao">Rio Preto, Ibitinga, Barretos, Itápolis e região</span>.</p>
       </div>
       <div>
         <h5>Contato</h5>
         <ul>
           <li>📞 (16) 99622-4950</li>
-          <li>📷 @arenasolar1</li>
-          <li>🌐 arenaenergiasolar.com.br</li>
+          <li>📷 @solaros</li>
+          <li>🌐 solaros.com.br</li>
           <li>📍 <span class="c-nome">Sua cidade</span> — SP</li>
         </ul>
       </div>
@@ -434,12 +434,12 @@ footer .end a{color:var(--gold)}
         </ul>
       </div>
     </div>
-    <div class="end"><p>© 2026 Arena Energia Solar · Interior de SP</p><p style="margin-top:8px">Powered by <a href="https://ordem.com.br/" target="_blank">ORDEM</a> · SolarOS™</p></div>
+    <div class="end"><p>© 2026 SolarOS · Interior de SP</p><p style="margin-top:8px">Powered by <a href="https://ordem.com.br/" target="_blank">ORDEM</a> · SolarOS™</p></div>
   </div>
 </footer>
 
 <!-- ===== WHATSAPP FLOAT ===== -->
-<a id="waFloat" href="https://wa.me/5516996224950?text=Ol%C3%A1%2C+quero+energia+solar+na+minha+casa+%28Arena+Solar%29" target="_blank" class="wa-float">
+<a id="waFloat" href="https://wa.me/5516996224950?text=Ol%C3%A1%2C+quero+energia+solar+na+minha+casa+%28SolarOS%29" target="_blank" class="wa-float">
   <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
   Falar agora
 </a>
@@ -450,7 +450,7 @@ footer .end a{color:var(--gold)}
     <button class="modal-close" onclick="closeWizard()" aria-label="Fechar">×</button>
     <div class="wizard" id="wizard">
       <div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:16%"></div></div>
-      <div class="step-label"><span id="stepName">Simulação Arena · Residencial</span><span class="step-count">Etapa <span id="stepNum">1</span> / 6</span></div>
+      <div class="step-label"><span id="stepName">Simulação SolarOS · Residencial</span><span class="step-count">Etapa <span id="stepNum">1</span> / 6</span></div>
 
       <div class="step active" data-step="nome">
         <h3>Vamos descobrir quanto a sua casa economiza com energia solar?</h3>
@@ -525,23 +525,23 @@ footer .end a{color:var(--gold)}
           <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
           Receber simulação no WhatsApp
         </button>
-        <p class="privacy" style="margin-top:14px">Vai abrir o WhatsApp da Arena com a simulação da sua casa já preenchida.</p>
+        <p class="privacy" style="margin-top:14px">Vai abrir o WhatsApp da SolarOS com a simulação da sua casa já preenchida.</p>
       </div>
     </div>
   </div>
 </div>
 
 <script>
-const WHATSAPP_DESTINO = '5516996224950'; // Arena (16) 99622-4950
+const WHATSAPP_DESTINO = '5516996224950'; // SolarOS (16) 99622-4950
 const SEGMENTO = 'Residencial';
 
 /* ===== CIDADE DINÂMICA (?cidade=) ===== */
 const CIDADES = {
-  'rio-preto': { nome:'Rio Preto', regiao:'Rio Preto e região', angulo:'Rio Preto é o polo do noroeste paulista, e o calor da região faz o ar-condicionado pesar na conta o ano todo. A Arena instala energia solar na sua casa com atendimento local — a partir de R$ 7.490 — e você para de pagar caro pra distribuidora.' },
-  'ibitinga': { nome:'Ibitinga', regiao:'Ibitinga e região', angulo:'Em Ibitinga, a capital do bordado, o sol é forte e a conta de luz não dá trégua. A Arena instala energia solar na sua casa com atendimento local — a partir de R$ 7.490 — e a economia começa já na primeira conta.' },
-  'barretos': { nome:'Barretos', regiao:'Barretos e região', angulo:'Em Barretos o calor não dá trégua: ar-condicionado e ventilação fazem a conta de luz disparar. A Arena instala energia solar na sua casa com atendimento local — a partir de R$ 7.490 — pra você usar energia à vontade sem medo da fatura.' },
-  'itapolis': { nome:'Itápolis', regiao:'Itápolis e região', angulo:'Em Itápolis o sol rende o ano todo — e cada real de energia conta no orçamento da família. A Arena instala energia solar na sua casa com atendimento local — a partir de R$ 7.490 — e você troca a conta cara por economia limpa.' },
-  '_default': { nome:'sua cidade', regiao:'Rio Preto, Ibitinga, Barretos, Itápolis e região', angulo:'No interior de São Paulo o sol é forte o ano todo — e a sua conta de luz só sobe. A Arena Solar instala energia solar na sua casa com atendimento local, a partir de R$ 7.490, e você para de pagar caro pra distribuidora.' }
+  'rio-preto': { nome:'Rio Preto', regiao:'Rio Preto e região', angulo:'Rio Preto é o polo do noroeste paulista, e o calor da região faz o ar-condicionado pesar na conta o ano todo. A SolarOS instala energia solar na sua casa com atendimento local — a partir de R$ 7.490 — e você para de pagar caro pra distribuidora.' },
+  'ibitinga': { nome:'Ibitinga', regiao:'Ibitinga e região', angulo:'Em Ibitinga, a capital do bordado, o sol é forte e a conta de luz não dá trégua. A SolarOS instala energia solar na sua casa com atendimento local — a partir de R$ 7.490 — e a economia começa já na primeira conta.' },
+  'barretos': { nome:'Barretos', regiao:'Barretos e região', angulo:'Em Barretos o calor não dá trégua: ar-condicionado e ventilação fazem a conta de luz disparar. A SolarOS instala energia solar na sua casa com atendimento local — a partir de R$ 7.490 — pra você usar energia à vontade sem medo da fatura.' },
+  'itapolis': { nome:'Itápolis', regiao:'Itápolis e região', angulo:'Em Itápolis o sol rende o ano todo — e cada real de energia conta no orçamento da família. A SolarOS instala energia solar na sua casa com atendimento local — a partir de R$ 7.490 — e você troca a conta cara por economia limpa.' },
+  '_default': { nome:'sua cidade', regiao:'Rio Preto, Ibitinga, Barretos, Itápolis e região', angulo:'No interior de São Paulo o sol é forte o ano todo — e a sua conta de luz só sobe. A SolarOS instala energia solar na sua casa com atendimento local, a partir de R$ 7.490, e você para de pagar caro pra distribuidora.' }
 };
 function slugify(s){return (s||'').toString().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
 const ALIASES = {'sao-jose-do-rio-preto':'rio-preto','s-j-rio-preto':'rio-preto','sjrp':'rio-preto','rio-preto-sp':'rio-preto'};
@@ -555,7 +555,7 @@ function applyCidade(){
   document.querySelectorAll('.c-regiao').forEach(el=>el.textContent=CID.regiao);
   const la=document.getElementById('localAngle'); if(la) la.textContent=CID.angulo;
   if(CID!==CIDADES._default){
-    document.title='Arena Solar · Energia solar residencial em '+CID.nome;
+    document.title='SolarOS · Energia solar residencial em '+CID.nome;
     const md=document.getElementById('metaDesc'); if(md) md.setAttribute('content','Energia solar pra sua casa em '+CID.nome+'. Reduza até 85% da conta de luz, a partir de R$ 7.490 instalado, com atendimento local e financiamento facilitado.');
     const fc=document.getElementById('f_cidade'); if(fc) fc.value=CID.nome+' - SP';
   }
@@ -590,7 +590,7 @@ function showErr(id){const e=document.getElementById(id);e.classList.add('show')
 function save(){ const key=document.querySelectorAll('.step')[currentStep].dataset.step; if(key==='nome')state.nome=document.getElementById('f_nome').value.trim(); if(key==='whatsapp')state.whatsapp=document.getElementById('f_whatsapp').value.trim(); if(key==='cidade')state.cidade=document.getElementById('f_cidade').value.trim(); if(key==='valor')state.valor=parseFloat(document.getElementById('f_valor').value.replace(/[^\d,.-]/g,'').replace(/\./g,'').replace(',','.')); }
 function calcular(){ if(!validate())return;save(); const conta=state.valor, nova=Math.round(conta*0.15), economiaMes=conta-nova; const ano=economiaMes*12,a3=economiaMes*36,a5=economiaMes*60; document.getElementById('r_antes').textContent='R$ '+fmt(conta); document.getElementById('r_depois').textContent='R$ '+fmt(nova); document.getElementById('r_1ano').textContent='R$ '+fmt(ano); document.getElementById('r_3anos').textContent='R$ '+fmt(a3); document.getElementById('r_5anos').textContent='R$ '+fmt(a5); showReport(); }
 function fmt(n){return n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});}
-function enviarWhatsApp(){ if(!document.getElementById('lgpd_e').checked){alert('Aceite a Política de Privacidade pra continuar.');return false;} const conta=state.valor,nova=Math.round(conta*0.15),economiaMes=conta-nova,ano=economiaMes*12,a3=economiaMes*36,a5=economiaMes*60; const msg='Olá, Arena! Fiz a simulação no site.\n\n'+ '*Perfil:* '+SEGMENTO+'\n*Nome:* '+state.nome+'\n*WhatsApp:* '+state.whatsapp+'\n*Cidade:* '+state.cidade+'\n'+ '*Imóvel:* '+state.tipo+'\n*Faixa da conta:* '+state.faixa+'\n'+ '*Valor da conta:* R$ '+fmt(conta)+'\n*Estimativa com solar:* R$ '+fmt(nova)+'\n'+ '*Economia projetada:*\n• 1 ano: R$ '+fmt(ano)+'\n• 3 anos: R$ '+fmt(a3)+'\n• 5 anos: R$ '+fmt(a5)+'\n\nQuero falar com um especialista da minha região.'; window.open('https://wa.me/'+WHATSAPP_DESTINO+'?text='+encodeURIComponent(msg),'_blank'); return false; }
+function enviarWhatsApp(){ if(!document.getElementById('lgpd_e').checked){alert('Aceite a Política de Privacidade pra continuar.');return false;} const conta=state.valor,nova=Math.round(conta*0.15),economiaMes=conta-nova,ano=economiaMes*12,a3=economiaMes*36,a5=economiaMes*60; const msg='Olá, SolarOS! Fiz a simulação no site.\n\n'+ '*Perfil:* '+SEGMENTO+'\n*Nome:* '+state.nome+'\n*WhatsApp:* '+state.whatsapp+'\n*Cidade:* '+state.cidade+'\n'+ '*Imóvel:* '+state.tipo+'\n*Faixa da conta:* '+state.faixa+'\n'+ '*Valor da conta:* R$ '+fmt(conta)+'\n*Estimativa com solar:* R$ '+fmt(nova)+'\n'+ '*Economia projetada:*\n• 1 ano: R$ '+fmt(ano)+'\n• 3 anos: R$ '+fmt(a3)+'\n• 5 anos: R$ '+fmt(a5)+'\n\nQuero falar com um especialista da minha região.'; window.open('https://wa.me/'+WHATSAPP_DESTINO+'?text='+encodeURIComponent(msg),'_blank'); return false; }
 
 document.addEventListener('DOMContentLoaded',()=>{
   applyCidade();

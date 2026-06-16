@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SolarOS · Energia solar para a sua casa em Natal e no RN</title>
+<meta name="description" id="metaDesc" content="Energia solar pra sua casa no Rio Grande do Norte. Reduza até 85% da conta de luz a partir de R$ 7.490 instalado, com atendimento potiguar e financiamento facilitado. Fale com a Sofia.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- =========================================================
+  SOLAROS · LP RESIDENCIAL (Natal/RN) · CIDADE DINÂMICA
+  Uso: ?cidade=natal | parnamirim | mossoro | sao-goncalo | macaiba
+  Sem parâmetro → "Grande Natal e região".
+  Promessa: até 85% (nova = 15% da conta). Contato único: Sofia (84) 99804-2818.
+========================================================= -->
+
+<style>
+:root{
+  --green:#16a34a;--green-2:#22c55e;--green-3:#4ade80;
+  --sky:#0ea5e9;--sky-2:#38bdf8;--sun:#facc15;--sun-2:#fde047;
+  --base:#06311f;--base-2:#0a3d28;--base-3:#0f5236;
+  --ink:#0e2c21;--ink-2:#4b6157;--ink-3:#7f968b;
+  --bg:#f1faf4;--bg-2:#e6f6ec;--white:#fff;--line:#d7ece0;--line-2:#c9e6d6;
+  --red:#dc2626;--ok:#16a34a;
+  --font:'Manrope',sans-serif;--font-2:'DM Sans',sans-serif;
+  --r:18px;--r-lg:28px;--r-pill:999px;
+  --sh:0 22px 60px rgba(6,49,31,.16);--sh-sm:0 10px 30px rgba(6,49,31,.09);
+  --cta:0 14px 32px rgba(22,163,74,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--white);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.eyebrow{font-family:var(--font);font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--green);display:inline-flex;align-items:center;gap:8px;margin-bottom:14px}
+.eyebrow::before{content:"☀";color:var(--sun);font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--font);font-weight:700;font-size:15px;border:none;cursor:pointer;border-radius:var(--r-pill);padding:15px 28px;transition:transform .18s,box-shadow .22s;line-height:1}
+.btn-cta{background:linear-gradient(135deg,var(--green-2),var(--green));color:#fff;box-shadow:var(--cta)}
+.btn-cta:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(22,163,74,.45)}
+.btn-sun{background:var(--sun);color:#4a3a06;box-shadow:0 14px 32px rgba(250,204,21,.4)}
+.btn-sun:hover{transform:translateY(-3px)}
+.btn-ghost{background:#fff;color:var(--green);border:1.5px solid var(--line-2)}
+.btn-ghost:hover{border-color:var(--green);transform:translateY(-2px)}
+.btn-lg{padding:18px 34px;font-size:16px}
+
+/* NAV (floating pill) */
+.nav-shell{position:sticky;top:0;z-index:50;padding:16px 0;background:linear-gradient(180deg,rgba(6,49,31,.45),transparent);pointer-events:none}
+.nav{pointer-events:auto;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:var(--r-pill);box-shadow:var(--sh-sm)}
+.nav .row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 12px 10px 22px}
+.brand{font-weight:800;font-size:22px;color:var(--base);display:flex;align-items:center;gap:9px}
+.brand .mk{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--sun),var(--green-2));display:grid;place-items:center;font-size:16px}
+.brand b{color:var(--green)}
+.nav .links{display:flex;gap:24px;font-size:14px;color:var(--ink-2);align-items:center;font-weight:600}
+.nav .links a:hover{color:var(--green)}
+.seg{display:flex;gap:4px}
+.seg a{font-size:11px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;padding:7px 12px;border-radius:var(--r-pill);color:var(--ink-3);border:1px solid var(--line-2)}
+.seg a.on{background:var(--green);color:#fff;border-color:var(--green)}
+@media(max-width:960px){.nav .links{display:none}}
+
+/* HERO (centered) */
+.hero{position:relative;background:radial-gradient(120% 120% at 50% -20%,var(--base-3),var(--base-2) 45%,var(--base));color:#fff;text-align:center;padding:64px 0 120px;overflow:hidden;margin-top:-78px}
+.hero::before{content:"";position:absolute;top:-90px;left:50%;transform:translateX(-50%);width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(250,204,21,.5),transparent 62%);filter:blur(20px)}
+.hero::after{content:"";position:absolute;bottom:-160px;right:-80px;width:420px;height:420px;background:radial-gradient(circle,rgba(56,189,248,.22),transparent 62%);filter:blur(70px)}
+.hero .inner{position:relative;z-index:1;max-width:840px;margin:0 auto;padding-top:96px}
+.hpill{display:inline-flex;align-items:center;gap:8px;background:rgba(74,222,128,.14);border:1px solid rgba(74,222,128,.4);color:var(--green-3);font-weight:600;font-size:13px;padding:8px 16px;border-radius:var(--r-pill);margin-bottom:22px}
+.hpill .d{width:7px;height:7px;border-radius:50%;background:var(--sun)}
+.hero h1{font-weight:800;font-size:clamp(34px,5.2vw,58px);line-height:1.05;letter-spacing:-.025em;margin-bottom:20px}
+.hero h1 .sun{color:var(--sun-2)}
+.hero h1 .sky{color:var(--sky-2)}
+.hero .lead{font-family:var(--font-2);color:rgba(255,255,255,.84);font-size:18px;max-width:600px;margin:0 auto 30px}
+.hero .acts{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.proof{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:760px;margin:46px auto 0}
+.pcard{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:var(--r);padding:20px;backdrop-filter:blur(8px)}
+.pcard .v{font-weight:800;font-size:26px;color:var(--sun-2);letter-spacing:-.02em;line-height:1}
+.pcard .v.sky{color:var(--sky-2)}
+.pcard .l{font-family:var(--font-2);font-size:12.5px;color:rgba(255,255,255,.72);margin-top:7px}
+@media(max-width:640px){.proof{grid-template-columns:1fr;gap:12px}.hero{padding-bottom:80px}}
+
+/* ZIGZAG BENEFITS */
+.zz-sec{padding:90px 0 30px;background:var(--white)}
+.zz-sec .head{text-align:center;max-width:680px;margin:0 auto 60px}
+.zz-sec h2{font-weight:800;font-size:clamp(28px,3.6vw,42px);letter-spacing:-.02em;line-height:1.12;margin-bottom:12px}
+.zz-sec h2 .g{color:var(--green)}
+.zz-sec .head p{font-family:var(--font-2);color:var(--ink-2);font-size:17px}
+.zz{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-bottom:60px}
+.zz.rev .zz-text{order:2}
+.zz-img{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh);border:1px solid var(--line);background:#bfe3ff;aspect-ratio:16/11;background-size:cover;background-position:center}
+.zz-text .tag{font-weight:700;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--sky);margin-bottom:8px}
+.zz-text h3{font-weight:800;font-size:clamp(22px,2.6vw,30px);letter-spacing:-.01em;line-height:1.18;margin-bottom:12px}
+.zz-text p{font-family:var(--font-2);color:var(--ink-2);font-size:15.5px;margin-bottom:16px}
+.zz-text ul{list-style:none;display:grid;gap:9px}
+.zz-text li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--ink)}
+.zz-text li::before{content:"✓";color:#fff;background:var(--green-2);width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;flex-shrink:0;margin-top:2px}
+@media(max-width:860px){.zz{grid-template-columns:1fr;gap:26px;margin-bottom:46px}.zz.rev .zz-text{order:0}}
+
+/* COMO FUNCIONA (steps) */
+.steps-sec{padding:80px 0;background:var(--bg-2)}
+.steps-sec .head{text-align:center;max-width:640px;margin:0 auto 50px}
+.steps-sec h2{font-weight:800;font-size:clamp(26px,3.4vw,40px);letter-spacing:-.02em;margin-bottom:10px}
+.steps-sec h2 .g{color:var(--green)}
+.steps-sec .head p{font-family:var(--font-2);color:var(--ink-2);font-size:16.5px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:st}
+.stp{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;position:relative;box-shadow:var(--sh-sm)}
+.stp .nn{counter-increment:st;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--green-2),var(--sky));color:#fff;font-weight:800;display:grid;place-items:center;font-size:18px;margin-bottom:14px}
+.stp .nn::before{content:counter(st)}
+.stp h4{font-weight:700;font-size:16px;margin-bottom:6px}
+.stp p{font-family:var(--font-2);font-size:13.5px;color:var(--ink-2)}
+.stp .ico{position:absolute;top:24px;right:22px;font-size:20px;opacity:.65}
+@media(max-width:880px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* CASES (rounded photo-top cards) */
+.cases{padding:88px 0;background:var(--white)}
+.cases .head{text-align:center;max-width:700px;margin:0 auto 48px}
+.cases h2{font-weight:800;font-size:clamp(28px,3.5vw,42px);letter-spacing:-.02em;line-height:1.12;margin-bottom:12px}
+.cases h2 .g{color:var(--green)}
+.cases .head p{font-family:var(--font-2);color:var(--ink-2);font-size:17px}
+.ccards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ccard{background:var(--white);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-sm);transition:transform .2s,box-shadow .22s}
+.ccard:hover{transform:translateY(-6px);box-shadow:var(--sh)}
+.ccard .ph{height:160px;background-size:cover;background-position:center;position:relative}
+.ccard .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(6,49,31,.7))}
+.ccard .ph .fam{position:absolute;z-index:1;bottom:12px;left:16px;right:16px;color:#fff;font-weight:800;font-size:16px;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.ccard .ph .fam small{display:block;font-weight:500;font-size:11.5px;color:rgba(255,255,255,.9);font-family:var(--font-2)}
+.ccard .ph .tag{position:absolute;z-index:1;top:12px;left:12px;background:var(--sun);color:#4a3a06;font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:5px 11px;border-radius:var(--r-pill)}
+.ccard .bd{padding:22px}
+.ccard .stars{color:var(--sun);font-size:15px;letter-spacing:2px;margin-bottom:10px}
+.ccard .q{font-family:var(--font-2);font-size:14px;color:var(--ink-2);line-height:1.55;font-style:italic;margin-bottom:16px}
+.ccard .econ{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed var(--line-2);padding-top:14px}
+.ccard .econ .ann{font-weight:800;font-size:18px;color:var(--green)}
+.ccard .econ .ann small{display:block;font-size:10px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3)}
+.ccard .econ .ba{font-family:var(--font-2);font-size:12px;color:var(--ink-2);text-align:right}
+.ccard .econ .ba s{color:var(--red)}
+.note{text-align:center;margin-top:24px;font-size:12.5px;color:var(--ink-3);font-style:italic}
+@media(max-width:900px){.ccards{grid-template-columns:1fr}}
+
+/* FAQ (single column) */
+.faq{padding:88px 0;background:var(--bg-2)}
+.faq .head{text-align:center;margin-bottom:42px}
+.faq h2{font-weight:800;font-size:clamp(28px,3.5vw,42px);letter-spacing:-.02em}
+.faq h2 .g{color:var(--green)}
+.qa{max-width:760px;margin:0 auto;display:grid;gap:14px}
+.qa details{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:20px 26px;box-shadow:var(--sh-sm)}
+.qa summary{font-weight:700;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.qa summary::after{content:"+";color:var(--green);font-size:24px;font-weight:600}
+.qa details[open] summary::after{content:"−"}
+.qa details p{font-family:var(--font-2);margin-top:13px;font-size:14.5px;color:var(--ink-2);line-height:1.65}
+
+/* CTA */
+.cta{padding:100px 0;background:radial-gradient(120% 130% at 50% 0%,var(--base-3),var(--base));color:#fff;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;top:-60px;left:50%;transform:translateX(-50%);width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(250,204,21,.35),transparent 60%);filter:blur(20px)}
+.cta h2{font-weight:800;font-size:clamp(30px,4.4vw,50px);letter-spacing:-.02em;line-height:1.08;margin-bottom:16px;position:relative}
+.cta h2 .sun{color:var(--sun-2)}
+.cta p{font-family:var(--font-2);color:rgba(255,255,255,.82);font-size:18px;max-width:580px;margin:0 auto 30px;position:relative}
+.cta .acts{position:relative;display:inline-flex;gap:14px;flex-wrap:wrap;justify-content:center}
+
+/* FOOTER */
+footer{background:var(--base);color:rgba(255,255,255,.72);padding:56px 0 28px}
+footer .grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px;margin-bottom:34px}
+footer .brand{color:#fff;margin-bottom:14px}
+footer .fd{font-family:var(--font-2);font-size:14px;line-height:1.6;color:rgba(255,255,255,.6);max-width:330px}
+footer h5{font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--green-3);margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:9px}
+footer li,footer li a{font-family:var(--font-2);font-size:14px;color:rgba(255,255,255,.7);display:flex;gap:8px;align-items:center}
+footer li a:hover{color:var(--sun-2)}
+footer .end{padding-top:24px;border-top:1px solid rgba(255,255,255,.08);text-align:center;font-family:var(--font-2);font-size:12px;color:rgba(255,255,255,.45)}
+footer .end a{color:var(--sun-2)}
+@media(max-width:760px){footer .grid{grid-template-columns:1fr;gap:26px}}
+
+/* WA FLOAT */
+.wa-float{position:fixed;bottom:24px;right:24px;background:#25D366;color:#fff;padding:14px 22px;border-radius:var(--r-pill);box-shadow:0 12px 30px rgba(0,0,0,.25);font-weight:700;font-size:14px;display:inline-flex;align-items:center;gap:9px;z-index:90;transition:transform .15s}
+.wa-float:hover{transform:translateY(-2px) scale(1.02)}
+.wa-float svg{width:19px;height:19px;fill:#fff}
+
+/* MODAL WIZARD */
+.modal-overlay{position:fixed;inset:0;background:rgba(6,30,20,.7);backdrop-filter:blur(6px);z-index:1000;display:none;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .25s}
+.modal-overlay.open{display:flex;opacity:1}
+.modal-card{background:#fff;border-radius:var(--r-lg);width:100%;max-width:470px;max-height:92vh;overflow-y:auto;box-shadow:0 30px 90px rgba(0,0,0,.5);position:relative;transform:translateY(16px) scale(.98);transition:transform .25s}
+.modal-overlay.open .modal-card{transform:none}
+.modal-close{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;background:#eef6f0;border:none;color:var(--ink-2);font-size:20px;cursor:pointer;display:grid;place-items:center;z-index:5}
+.modal-close:hover{background:#e0efe6}
+.wizard{padding:32px 28px}
+.progress-bar{height:5px;background:#e3f1e8;border-radius:999px;overflow:hidden;margin:6px 0 8px}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--green),var(--sky));transition:width .4s;border-radius:999px}
+.step-label{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--green);display:flex;justify-content:space-between;margin-bottom:22px}
+.step-label .sc{color:var(--ink-3)}
+.step{display:none;animation:fade .3s ease}
+.step.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.step h3{font-weight:800;font-size:20px;letter-spacing:-.01em;line-height:1.25;margin-bottom:6px}
+.step .ss{font-family:var(--font-2);font-size:13px;color:var(--ink-2);margin-bottom:18px}
+.wizard input[type=text],.wizard input[type=tel]{width:100%;padding:14px 16px;border:1.5px solid #d9ece1;border-radius:14px;font-family:var(--font);font-size:15px;color:var(--ink);transition:border-color .15s,box-shadow .15s}
+.wizard input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(22,163,74,.15)}
+.wizard input::placeholder{color:#a9c2b4}
+.wizard label.fl{font-size:12px;font-weight:700;display:block;margin-bottom:6px}
+.wizard .err{color:var(--red);font-size:12.5px;margin-top:8px;display:none}
+.wizard .err.show{display:block}
+.choice-grid{display:grid;gap:11px;margin-bottom:12px}
+.choice{display:flex;gap:13px;align-items:center;padding:15px 16px;border:1.5px solid #d9ece1;border-radius:14px;cursor:pointer;background:#fff;transition:all .15s;text-align:left;width:100%;font-family:var(--font)}
+.choice:hover{border-color:var(--green);background:rgba(22,163,74,.03)}
+.choice.selected{border-color:var(--green);background:rgba(22,163,74,.06);box-shadow:0 4px 14px rgba(22,163,74,.14)}
+.choice .ic{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--green-2),var(--sky));color:#fff;display:grid;place-items:center;font-size:19px;flex-shrink:0}
+.choice .ttl{font-weight:700;font-size:14.5px;display:block}
+.choice .desc{font-family:var(--font-2);font-size:12.5px;color:var(--ink-2);margin-top:2px;display:block}
+.wizard-nav{display:flex;gap:10px;margin-top:16px}
+.btn-back{background:#fff;border:1.5px solid #d9ece1;color:var(--ink);padding:13px 22px;border-radius:var(--r-pill);font-family:var(--font);font-weight:700;font-size:14px;cursor:pointer}
+.btn-back:hover{border-color:var(--green);color:var(--green)}
+.btn-next{flex:1;background:linear-gradient(135deg,var(--green-2),var(--green));color:#fff;border:none;border-radius:var(--r-pill);font-family:var(--font);font-weight:700;font-size:14.5px;padding:13px 22px;cursor:pointer;box-shadow:var(--cta)}
+.btn-next:hover{transform:translateY(-1px)}
+.report{display:none;animation:fade .5s ease}
+.report.active{display:block}
+.rbadge{display:inline-flex;align-items:center;gap:8px;background:var(--bg-2);color:var(--green);font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:7px 14px;border-radius:var(--r-pill);margin-bottom:14px}
+.report .rt{font-weight:800;font-size:21px;letter-spacing:-.01em;line-height:1.2;margin-bottom:20px}
+.report .rt b{color:var(--green)}
+.ba{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin-bottom:20px}
+.bac{border:1.5px solid #d9ece1;border-radius:16px;padding:16px;text-align:center}
+.bac.b{background:#fef4f4;border-color:#f4caca}.bac.a{background:#ecfaf1;border-color:#bce8cd}
+.bac .l{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.bac.b .l{color:var(--red)}.bac.a .l{color:var(--ok)}
+.bac .v{font-weight:800;font-size:22px;letter-spacing:-.02em}
+.bac.b .v{color:var(--red);text-decoration:line-through;text-decoration-color:#e9a8a8}.bac.a .v{color:var(--ok)}
+.arrow{font-size:20px;color:var(--green)}
+.proj{background:var(--bg);border-radius:16px;padding:18px;margin-bottom:20px}
+.proj .pt{font-weight:700;font-size:14px;margin-bottom:14px}
+.pbars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end;height:120px}
+.pbw{display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;justify-content:flex-end}
+.pbv{font-size:11px;font-weight:700}
+.pb{width:100%;border-radius:8px 8px 0 0;background:linear-gradient(180deg,var(--sun),var(--green-2))}
+.pb.b1{height:32%}.pb.b2{height:62%}.pb.b3{height:100%}
+.pbl{font-size:10px;color:var(--ink-2);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.btn-wa{width:100%;background:linear-gradient(135deg,#25D366,#1da851);color:#fff;border:none;border-radius:var(--r-pill);font-weight:800;font-size:15px;padding:16px;cursor:pointer;box-shadow:0 12px 30px rgba(37,211,102,.32);display:inline-flex;align-items:center;justify-content:center;gap:10px}
+.btn-wa:hover{transform:translateY(-2px)}
+.btn-wa svg{width:19px;height:19px;fill:#fff}
+.privacy{font-family:var(--font-2);font-size:11.5px;color:var(--ink-3);text-align:center;margin-top:14px;line-height:1.5}
+.privacy a{color:var(--green);text-decoration:underline}
+.privacy label{display:flex;gap:8px;align-items:flex-start;text-align:left;cursor:pointer}
+.privacy input{margin-top:2px;accent-color:var(--green)}
+</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<div class="nav-shell">
+  <div class="wrap">
+    <nav class="nav">
+      <div class="row">
+        <div class="brand"><span class="mk">☀️</span>Solar<b>OS</b></div>
+        <div class="links">
+          <a href="#beneficios">Vantagens</a>
+          <a href="#como">Como funciona</a>
+          <a href="#cases">Famílias</a>
+          <div class="seg">
+            <a class="on" href="#">Pra sua casa</a>
+            <a id="lnkCom" href="../solaros-lp2/index-DEMO.html">Pra sua empresa</a>
+          </div>
+        </div>
+        <button class="btn btn-cta" onclick="openWizard()">Simular economia</button>
+      </div>
+    </nav>
+  </div>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="wrap">
+    <div class="inner">
+      <span class="hpill"><span class="d"></span>Energia solar pra sua casa · <span class="c-regiao">Grande Natal</span></span>
+      <h1>Sua casa em <span class="c-nome">sua cidade</span> com <span class="sun">o sol de Natal</span> pagando a conta — e até <span class="sky">85% menos</span> de luz.</h1>
+      <p class="lead" id="localAngle">No Rio Grande do Norte o sol brilha o ano inteiro — e a sua conta de luz só sobe. A SolarOS instala energia solar na sua casa a partir de R$ 7.490, com atendimento potiguar, e você para de pagar caro pra Cosern e ganha conforto sem medo da fatura.</p>
+      <div class="acts">
+        <button class="btn btn-cta btn-lg" onclick="openWizard()">☀️ Simular a economia da minha casa</button>
+        <a class="btn btn-ghost btn-lg" href="https://wa.me/5584998042818?text=Ol%C3%A1%2C%20Sofia!%20Quero%20energia%20solar%20na%20minha%20casa%20(SolarOS)." target="_blank" rel="noopener">Falar com a Sofia</a>
+      </div>
+      <div class="proof">
+        <div class="pcard"><div class="v">até 85%</div><div class="l">menos na conta de luz, todo mês</div></div>
+        <div class="pcard"><div class="v sky">R$ 7.490</div><div class="l">a partir de · sistema instalado</div></div>
+        <div class="pcard"><div class="v">25+ anos</div><div class="l">de geração com baixa manutenção</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ZIGZAG BENEFITS ===== -->
+<section id="beneficios" class="zz-sec">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow" style="justify-content:center;display:inline-flex">Energia solar pra sua casa</span>
+      <h2>O sol potiguar trabalhando <span class="g">a favor da sua família</span></h2>
+      <p>Em <span class="c-nome">sua cidade</span>, a SolarOS projeta e instala o sistema certo pro consumo da sua casa — e a economia começa já na primeira conta.</p>
+    </div>
+
+    <div class="zz">
+      <div class="zz-text">
+        <div class="tag">Conforto sem culpa</div>
+        <h3>Ligue o ar à vontade no calor de Natal</h3>
+        <p>Aqui o ar-condicionado e o chuveiro elétrico fazem a conta disparar. Com energia própria, você usa o que precisar sem aquele aperto no fim do mês.</p>
+        <ul>
+          <li>Até 85% de redução na conta de luz</li>
+          <li>A casa gera a própria energia sob o sol do RN</li>
+          <li>Economia limpa por mais de 25 anos</li>
+        </ul>
+      </div>
+      <div class="zz-img" style="background-image:url('assets/scene-house.svg')"></div>
+    </div>
+
+    <div class="zz rev">
+      <div class="zz-text">
+        <div class="tag">Vale mais a pena</div>
+        <h3>Cabe no bolso e valoriza o seu imóvel</h3>
+        <p>A partir de R$ 7.490 instalado e com financiamento facilitado — em muitos casos a parcela cabe dentro da economia. E uma casa com energia solar vale mais na hora de vender ou alugar.</p>
+        <ul>
+          <li>Entrada acessível e parcelas que cabem na economia</li>
+          <li>Imóvel mais valorizado e mais atrativo</li>
+          <li>Você troca o "aluguel" da Cosern por patrimônio</li>
+        </ul>
+      </div>
+      <div class="zz-img" style="background-image:url('assets/scene-panels.svg')"></div>
+    </div>
+
+    <div class="zz">
+      <div class="zz-text">
+        <div class="tag">Simples de verdade</div>
+        <h3>A gente cuida de tudo — você só economiza</h3>
+        <p>Projeto, instalação de qualidade e homologação junto à Neoenergia Cosern: a SolarOS resolve. Depois é baixa manutenção e tranquilidade por muitos anos.</p>
+        <ul>
+          <li>Equipe potiguar do início ao fim</li>
+          <li>Instalação rápida e sem bagunça</li>
+          <li>Baixíssima manutenção (atenção só à maresia do litoral)</li>
+        </ul>
+      </div>
+      <div class="zz-img" style="background-image:url('assets/scene-agro.svg')"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COMO FUNCIONA ===== -->
+<section id="como" class="steps-sec">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow" style="justify-content:center;display:inline-flex">Como funciona</span>
+      <h2>Da simulação à economia em <span class="g">4 passos</span></h2>
+      <p>Sem complicação. Você fala com a Sofia e a SolarOS conduz o resto.</p>
+    </div>
+    <div class="steps">
+      <div class="stp"><div class="nn"></div><div class="ico">📱</div><h4>Simulação grátis</h4><p>Em 1 minuto você descobre quanto a sua casa pode economizar — e a Sofia recebe seu pedido no WhatsApp.</p></div>
+      <div class="stp"><div class="nn"></div><div class="ico">📐</div><h4>Projeto sob medida</h4><p>Visita técnica e um projeto dimensionado pro consumo real da sua casa, com proposta clara.</p></div>
+      <div class="stp"><div class="nn"></div><div class="ico">🔧</div><h4>Instalação</h4><p>Equipe local instala com qualidade e cuida da homologação junto à Cosern.</p></div>
+      <div class="stp"><div class="nn"></div><div class="ico">☀️</div><h4>Economia todo mês</h4><p>A conta despenca já no primeiro ciclo — e segue baixa por mais de 25 anos.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CASES ===== -->
+<section id="cases" class="cases">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow" style="justify-content:center;display:inline-flex">Famílias SolarOS</span>
+      <h2>Casas potiguares que já <span class="g">geram a própria energia</span></h2>
+      <p>Famílias do RN que pararam de pagar conta cara e hoje têm o sol trabalhando por elas.</p>
+    </div>
+    <div class="ccards">
+      <article class="ccard">
+        <div class="ph" style="background-image:url('assets/scene-house.svg');background-color:#0a3d28"><span class="tag">Residencial</span><div class="fam">Família Dantas<small>Natal/RN · Fotovoltaico</small></div></div>
+        <div class="bd">
+          <div class="stars">★★★★★</div>
+          <p class="q">"Com o ar ligado o dia todo, a conta vivia nas alturas. Caiu de R$ 680 pra menos de R$ 100 e a casa ficou fresca sem peso no bolso."</p>
+          <div class="econ"><div class="ann"><small>Economia/ano</small>R$ 7.000</div><div class="ba">Conta: <s>R$ 680</s> → <b>R$ 99</b>/mês</div></div>
+        </div>
+      </article>
+      <article class="ccard">
+        <div class="ph" style="background-image:url('assets/scene-panels.svg');background-color:#0f5236"><span class="tag">Residencial</span><div class="fam">Família Bezerra<small>Parnamirim/RN · Fotovoltaico</small></div></div>
+        <div class="bd">
+          <div class="stars">★★★★★</div>
+          <p class="q">"Instalaram em poucos dias e sem sujeira nenhuma. A economia apareceu logo na primeira conta — melhor decisão da casa."</p>
+          <div class="econ"><div class="ann"><small>Economia/ano</small>R$ 5.500</div><div class="ba">Conta: <s>R$ 540</s> → <b>R$ 85</b>/mês</div></div>
+        </div>
+      </article>
+      <article class="ccard">
+        <div class="ph" style="background-image:url('assets/scene-agro.svg');background-color:#0a3d28"><span class="tag">Chácara</span><div class="fam">Família Medeiros<small>Mossoró/RN · Fotovoltaico</small></div></div>
+        <div class="bd">
+          <div class="stars">★★★★★</div>
+          <p class="q">"Na chácara, com bomba d'água e ar no calor de Mossoró, gastávamos demais. O telhado virou usina e agora é só economia."</p>
+          <div class="econ"><div class="ann"><small>Economia/ano</small>R$ 12.800</div><div class="ba">Conta: <s>R$ 1.250</s> → <b>R$ 187</b>/mês</div></div>
+        </div>
+      </article>
+    </div>
+    <p class="note">Depoimentos, famílias e valores ilustrativos, criados para esta demonstração.</p>
+    <div style="text-align:center;margin-top:36px"><button class="btn btn-sun btn-lg" onclick="openWizard()">Quero economizar na minha casa ☀️</button></div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq">
+  <div class="wrap">
+    <div class="head"><span class="eyebrow" style="justify-content:center;display:inline-flex">Dúvidas</span><h2>Perguntas <span class="g">frequentes</span></h2></div>
+    <div class="qa">
+      <details open><summary>Quanto eu economizo de verdade?</summary><p>Um sistema bem dimensionado reduz até 85% da conta de luz. Quanto exatamente depende do consumo da sua casa — por isso a simulação é o primeiro passo. No calor do RN, casas com ar-condicionado e chuveiro elétrico costumam ter o maior ganho.</p></details>
+      <details><summary>A SolarOS atende em <span class="c-nome">minha cidade</span>?</summary><p>Sim — atendemos Natal, Parnamirim, Mossoró, São Gonçalo do Amarante, Macaíba e região. Você é atendido por gente da terra, não por call center de fora. Fale com a Sofia: (84) 99804-2818.</p></details>
+      <details><summary>Quanto custa pra começar?</summary><p>Os sistemas residenciais começam a partir de R$ 7.490 instalado, com financiamento facilitado — em muitos casos a parcela cabe dentro da economia que você já passa a ter na conta. Na simulação a Sofia te mostra os números do seu caso.</p></details>
+      <details><summary>Dá muito trabalho de manutenção?</summary><p>Quase nenhum: uma limpeza periódica dos painéis e pronto, por mais de 25 anos. Aqui no litoral a gente orienta a frequência ideal por causa da maresia.</p></details>
+      <details><summary>Quanto tempo demora pra instalar?</summary><p>Depende do tamanho do sistema e da homologação junto à Neoenergia Cosern. Na visita técnica a equipe local da SolarOS te passa o prazo real do seu caso.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta">
+  <div class="wrap">
+    <h2>Sua próxima conta de luz pode ser a<br><span class="sun">última conta cara</span> da sua casa.</h2>
+    <p>Faça uma simulação gratuita e veja em minutos quanto a SolarOS economiza na sua casa em <span class="c-nome">sua cidade</span> — sem compromisso.</p>
+    <div class="acts">
+      <button class="btn btn-sun btn-lg" onclick="openWizard()">☀️ Simular a economia da minha casa</button>
+      <a class="btn btn-ghost btn-lg" href="https://wa.me/5584998042818?text=Ol%C3%A1%2C%20Sofia!%20Quero%20simular%20energia%20solar%20pra%20minha%20casa." target="_blank" rel="noopener">Falar com a Sofia</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="contato">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="brand">Solar<b style="color:var(--green-3)">OS</b></div>
+        <p class="fd">Energia solar pra sua casa no Rio Grande do Norte. Atendimento potiguar em Natal, Parnamirim, Mossoró, São Gonçalo do Amarante, Macaíba e região.</p>
+      </div>
+      <div>
+        <h5>Contato</h5>
+        <ul>
+          <li>☀️ Fale com a Sofia</li>
+          <li><a href="tel:+5584998042818">📞 (84) 99804-2818</a></li>
+          <li>📷 @solaros</li>
+          <li>🌐 solaros.com.br</li>
+        </ul>
+      </div>
+      <div>
+        <h5>Soluções</h5>
+        <ul>
+          <li><a href="#">▸ Energia solar residencial</a></li>
+          <li><a href="../solaros-lp2/index-DEMO.html">▸ Energia solar pra empresa</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="end"><p>© 2026 SolarOS · Natal · Rio Grande do Norte · Vendas: Sofia</p><p style="margin-top:8px">Powered by <a href="https://ordem.com.br/" target="_blank" rel="noopener">ORDEM</a> · SolarOS™</p></div>
+  </div>
+</footer>
+
+<!-- ===== WHATSAPP FLOAT ===== -->
+<a href="https://wa.me/5584998042818?text=Ol%C3%A1%2C%20Sofia!%20Quero%20energia%20solar%20na%20minha%20casa%20(SolarOS)." target="_blank" rel="noopener" class="wa-float">
+  <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
+  Fale com a Sofia
+</a>
+
+<!-- ===== MODAL WIZARD ===== -->
+<div class="modal-overlay" id="wizardModal" onclick="if(event.target===this)closeWizard()">
+  <div class="modal-card">
+    <button class="modal-close" onclick="closeWizard()" aria-label="Fechar">×</button>
+    <div class="wizard" id="wizard">
+      <div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:16%"></div></div>
+      <div class="step-label"><span id="stepName">Simulação SolarOS · Residencial</span><span class="sc">Etapa <span id="stepNum">1</span> / 6</span></div>
+
+      <div class="step active" data-step="nome">
+        <h3>Vamos descobrir quanto a sua casa economiza com energia solar?</h3>
+        <p class="ss">Simulação gratuita · leva menos de 1 minuto · você fala com a Sofia</p>
+        <label class="fl">Qual o seu nome? *</label>
+        <input type="text" id="f_nome" placeholder="Digite seu nome completo">
+        <div class="err" id="err_nome">Digite seu nome pra continuar.</div>
+        <div class="wizard-nav"><button class="btn-next" onclick="next()">Continuar →</button></div>
+      </div>
+      <div class="step" data-step="whatsapp">
+        <h3>Que bom, <span class="dyn-nome">!</span></h3>
+        <p class="ss">Pra onde a Sofia envia a simulação?</p>
+        <label class="fl">WhatsApp com DDD *</label>
+        <input type="tel" id="f_whatsapp" placeholder="(84) 00000-0000" inputmode="tel">
+        <div class="err" id="err_whatsapp">Digite um WhatsApp válido (com DDD).</div>
+        <div class="wizard-nav"><button class="btn-back" onclick="back()">Voltar</button><button class="btn-next" onclick="next()">Continuar →</button></div>
+      </div>
+      <div class="step" data-step="cidade">
+        <h3>Qual a sua cidade?</h3>
+        <p class="ss">Atendemos Natal, Parnamirim, Mossoró, São Gonçalo do Amarante, Macaíba e região</p>
+        <label class="fl">Cidade *</label>
+        <input type="text" id="f_cidade" placeholder="Ex: Natal - RN">
+        <div class="err" id="err_cidade">Informe sua cidade.</div>
+        <div class="wizard-nav"><button class="btn-back" onclick="back()">Voltar</button><button class="btn-next" onclick="next()">Continuar →</button></div>
+      </div>
+      <div class="step" data-step="tipo">
+        <h3>Como é o seu imóvel?</h3>
+        <p class="ss">Pra entender o telhado e o espaço:</p>
+        <div class="choice-grid">
+          <button class="choice" data-val="Casa" onclick="selectChoice(this,'tipo')"><span class="ic">🏠</span><span><span class="ttl">Casa</span><span class="desc">Térrea</span></span></button>
+          <button class="choice" data-val="Sobrado" onclick="selectChoice(this,'tipo')"><span class="ic">🏡</span><span><span class="ttl">Sobrado</span><span class="desc">Dois ou mais andares</span></span></button>
+          <button class="choice" data-val="Chácara / Sítio" onclick="selectChoice(this,'tipo')"><span class="ic">🌳</span><span><span class="ttl">Chácara / Sítio</span><span class="desc">Imóvel rural</span></span></button>
+        </div>
+        <div class="wizard-nav"><button class="btn-back" onclick="back()">Voltar</button></div>
+      </div>
+      <div class="step" data-step="faixa">
+        <h3>Qual o valor da sua conta de luz?</h3>
+        <p class="ss">Selecione a faixa:</p>
+        <div class="choice-grid">
+          <button class="choice" data-val="Menor que R$ 400" onclick="selectChoice(this,'faixa')"><span class="ic">↓</span><span><span class="ttl">Menor que R$ 400</span><span class="desc">Sistemas compactos</span></span></button>
+          <button class="choice" data-val="Maior que R$ 400" onclick="selectChoice(this,'faixa')"><span class="ic">$</span><span><span class="ttl">Maior que R$ 400</span><span class="desc">Maior economia</span></span></button>
+        </div>
+        <div class="wizard-nav"><button class="btn-back" onclick="back()">Voltar</button></div>
+      </div>
+      <div class="step" data-step="valor">
+        <h3>Qual o valor médio da sua conta?</h3>
+        <p class="ss">Pra calcular a economia da sua casa</p>
+        <label class="fl">Valor mensal *</label>
+        <input type="text" id="f_valor" placeholder="R$ 0,00" inputmode="numeric">
+        <div class="err" id="err_valor">Informe o valor médio da conta.</div>
+        <div class="wizard-nav"><button class="btn-back" onclick="back()">Voltar</button><button class="btn-next" onclick="calcular()">Calcular economia</button></div>
+      </div>
+
+      <div class="report" id="reportEconomia">
+        <span class="rbadge">Simulação concluída</span>
+        <h3 class="rt"><span class="dyn-nome">oi</span>, a economia da sua casa <b>está pronta!</b></h3>
+        <div class="ba">
+          <div class="bac b"><div class="l">Conta hoje</div><div class="v" id="r_antes">R$ 500,00</div></div>
+          <div class="arrow">→</div>
+          <div class="bac a"><div class="l">Com solar</div><div class="v" id="r_depois">R$ 75,00</div></div>
+        </div>
+        <div class="proj">
+          <div class="pt">Sua economia acumulada</div>
+          <div class="pbars">
+            <div class="pbw"><div class="pbv" id="r_1ano">R$ 5.100</div><div class="pb b1"></div><div class="pbl">1 ano</div></div>
+            <div class="pbw"><div class="pbv" id="r_3anos">R$ 15.300</div><div class="pb b2"></div><div class="pbl">3 anos</div></div>
+            <div class="pbw"><div class="pbv" id="r_5anos">R$ 25.500</div><div class="pb b3"></div><div class="pbl">5 anos</div></div>
+          </div>
+        </div>
+        <div class="privacy" style="margin-bottom:14px"><label><input type="checkbox" id="lgpd_e" checked><span>Li e concordo com a <a href="#">Política de Privacidade</a> e autorizo o contato comercial, conforme a LGPD (Lei 13.709/2018).</span></label></div>
+        <button class="btn-wa" onclick="return enviarWhatsApp()">
+          <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
+          Receber simulação · falar com a Sofia
+        </button>
+        <p class="privacy" style="margin-top:14px">Vai abrir o WhatsApp da Sofia (SolarOS) com a simulação da sua casa já preenchida.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const WHATSAPP_DESTINO = '5584998042818'; // SolarOS · Sofia · (84) 99804-2818
+const SEGMENTO = 'Residencial';
+
+/* ===== CIDADE DINÂMICA (?cidade=) ===== */
+const CIDADES = {
+  'natal': { nome:'Natal', regiao:'Natal e região', angulo:'Natal é a Cidade do Sol: o calor litorâneo mantém ventilador, ar-condicionado e chuveiro ligados o ano todo, e a conta de luz não dá trégua. A SolarOS instala energia solar na sua casa com atendimento potiguar, a partir de R$ 7.490, e você ganha conforto sem medo da fatura.' },
+  'parnamirim': { nome:'Parnamirim', regiao:'Parnamirim e região', angulo:'Em Parnamirim, vizinha de Natal, as famílias sentem o mesmo sol forte e a mesma conta cara da Cosern. A SolarOS instala energia solar na sua casa com equipe local, a partir de R$ 7.490, e a economia começa na primeira conta.' },
+  'mossoro': { nome:'Mossoró', regiao:'Mossoró e região', angulo:'Em Mossoró o calor é de virar lenda — e o ar-condicionado faz a conta disparar. A SolarOS instala energia solar na sua casa com atendimento local, a partir de R$ 7.490, pra você usar energia à vontade sem aperto no fim do mês.' },
+  'sao-goncalo': { nome:'São Gonçalo do Amarante', regiao:'São Gonçalo do Amarante e região', angulo:'Em São Gonçalo do Amarante o sol rende o ano todo — e cada real na conta de luz pesa no orçamento da família. A SolarOS instala energia solar na sua casa com gente da região, a partir de R$ 7.490.' },
+  'macaiba': { nome:'Macaíba', regiao:'Macaíba e região', angulo:'Em Macaíba o sol é forte o ano inteiro e a conta de luz só sobe. A SolarOS instala energia solar na sua casa com atendimento potiguar, a partir de R$ 7.490, e você troca conta cara por economia.' },
+  '_default': { nome:'sua cidade', regiao:'Natal, Parnamirim, Mossoró, São Gonçalo do Amarante, Macaíba e região', angulo:'No Rio Grande do Norte o sol brilha o ano inteiro — e a sua conta de luz só sobe. A SolarOS instala energia solar na sua casa com atendimento potiguar, a partir de R$ 7.490, e você para de pagar caro pra Cosern.' }
+};
+function slugify(s){return (s||'').toString().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
+const ALIASES = {'natal-rn':'natal','grande-natal':'natal','sao-goncalo-do-amarante':'sao-goncalo','parnamirim-rn':'parnamirim','mossoro-rn':'mossoro'};
+let CID = CIDADES._default;
+function applyCidade(){
+  const raw = new URLSearchParams(location.search).get('cidade');
+  let slug = slugify(raw);
+  if(ALIASES[slug]) slug = ALIASES[slug];
+  CID = CIDADES[slug] || CIDADES._default;
+  document.querySelectorAll('.c-nome').forEach(el=>el.textContent=CID.nome);
+  document.querySelectorAll('.c-regiao').forEach(el=>el.textContent=CID.regiao);
+  const la=document.getElementById('localAngle'); if(la) la.textContent=CID.angulo;
+  if(CID!==CIDADES._default){
+    document.title='SolarOS · Energia solar residencial em '+CID.nome+' (RN)';
+    const md=document.getElementById('metaDesc'); if(md) md.setAttribute('content','Energia solar pra sua casa em '+CID.nome+', RN. Reduza até 85% da conta de luz a partir de R$ 7.490 instalado, com atendimento potiguar. Fale com a Sofia.');
+    const fc=document.getElementById('f_cidade'); if(fc) fc.value=CID.nome+' - RN';
+  }
+  const com=document.getElementById('lnkCom'); if(com&&raw) com.href='../solaros-lp2/index-DEMO.html?cidade='+encodeURIComponent(slug);
+}
+
+/* ===== WIZARD ===== */
+const state = { nome:'', whatsapp:'', cidade:'', tipo:'', faixa:'', valor:0 };
+let currentStep = 0; let stepHistory = [0];
+function openWizard(){ const m=document.getElementById('wizardModal'); resetWizard(); m.classList.add('open'); document.body.style.overflow='hidden'; setTimeout(()=>{const n=document.getElementById('f_nome');if(n)n.focus();},120); }
+function closeWizard(){ document.getElementById('wizardModal').classList.remove('open'); document.body.style.overflow=''; }
+function resetWizard(){ Object.keys(state).forEach(k=>state[k]=(k==='valor'?0:'')); document.querySelectorAll('.choice').forEach(c=>c.classList.remove('selected')); document.querySelectorAll('#f_nome,#f_whatsapp,#f_valor').forEach(i=>i.value=''); const fc=document.getElementById('f_cidade'); if(fc&&CID!==CIDADES._default) fc.value=CID.nome+' - RN'; else if(fc) fc.value=''; document.querySelectorAll('.report').forEach(r=>r.classList.remove('active')); currentStep=0; stepHistory=[0]; showStep(0); }
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeWizard(); });
+function idxByName(name){const s=document.querySelectorAll('.step');for(let i=0;i<s.length;i++)if(s[i].dataset.step===name)return i;return -1;}
+function getNextStep(fromIdx){const order=['nome','whatsapp','cidade','tipo','faixa','valor'];const cur=document.querySelectorAll('.step')[fromIdx].dataset.step;const i=order.indexOf(cur);if(i>=0&&i<order.length-1)return idxByName(order[i+1]);return -1;}
+function showStep(idx){ const steps=document.querySelectorAll('.step'),reports=document.querySelectorAll('.report'); steps.forEach(s=>s.classList.remove('active'));reports.forEach(r=>r.classList.remove('active')); if(idx>=0&&idx<steps.length){steps[idx].classList.add('active');currentStep=idx;updateProgress(idx);updateDyn();} }
+function showReport(){ document.querySelectorAll('.step').forEach(s=>s.classList.remove('active')); document.getElementById('reportEconomia').classList.add('active'); document.getElementById('progressFill').style.width='100%'; document.getElementById('stepName').textContent='Resultado';document.getElementById('stepNum').textContent='✓'; updateDyn(); }
+function updateProgress(idx){ const map={nome:16,whatsapp:33,cidade:50,tipo:66,faixa:83,valor:95}; const cur=document.querySelectorAll('.step')[idx].dataset.step; document.getElementById('progressFill').style.width=(map[cur]||16)+'%'; document.getElementById('stepNum').textContent=idx+1; }
+function updateDyn(){ const nome=(state.nome.split(' ')[0])||'oi'; document.querySelectorAll('.dyn-nome').forEach(el=>el.textContent=nome); }
+function next(){ if(!validate())return; save(); const n=getNextStep(currentStep); if(n>=0){stepHistory.push(n);showStep(n);} }
+function back(){ if(stepHistory.length>1){stepHistory.pop();showStep(stepHistory[stepHistory.length-1]);} }
+function selectChoice(btn,key){ btn.parentElement.querySelectorAll('.choice').forEach(c=>c.classList.remove('selected')); btn.classList.add('selected');state[key]=btn.dataset.val; setTimeout(()=>{const n=getNextStep(currentStep); if(n>=0){stepHistory.push(n);showStep(n);}},260); }
+function validate(){ const key=document.querySelectorAll('.step')[currentStep].dataset.step; if(key==='nome'){if(document.getElementById('f_nome').value.trim().length<2)return showErr('err_nome');return true;} if(key==='whatsapp'){if(document.getElementById('f_whatsapp').value.replace(/\D/g,'').length<10)return showErr('err_whatsapp');return true;} if(key==='cidade'){if(document.getElementById('f_cidade').value.trim().length<3)return showErr('err_cidade');return true;} if(key==='valor'){const num=parseFloat(document.getElementById('f_valor').value.replace(/[^\d,.-]/g,'').replace(/\./g,'').replace(',','.'));if(isNaN(num)||num<=0)return showErr('err_valor');return true;} return true; }
+function showErr(id){const e=document.getElementById(id);e.classList.add('show');setTimeout(()=>e.classList.remove('show'),3500);return false;}
+function save(){ const key=document.querySelectorAll('.step')[currentStep].dataset.step; if(key==='nome')state.nome=document.getElementById('f_nome').value.trim(); if(key==='whatsapp')state.whatsapp=document.getElementById('f_whatsapp').value.trim(); if(key==='cidade')state.cidade=document.getElementById('f_cidade').value.trim(); if(key==='valor')state.valor=parseFloat(document.getElementById('f_valor').value.replace(/[^\d,.-]/g,'').replace(/\./g,'').replace(',','.')); }
+function calcular(){ if(!validate())return;save(); const conta=state.valor, nova=Math.round(conta*0.15), economiaMes=conta-nova; const ano=economiaMes*12,a3=economiaMes*36,a5=economiaMes*60; document.getElementById('r_antes').textContent='R$ '+fmt(conta); document.getElementById('r_depois').textContent='R$ '+fmt(nova); document.getElementById('r_1ano').textContent='R$ '+fmt(ano); document.getElementById('r_3anos').textContent='R$ '+fmt(a3); document.getElementById('r_5anos').textContent='R$ '+fmt(a5); showReport(); }
+function fmt(n){return n.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function enviarWhatsApp(){ if(!document.getElementById('lgpd_e').checked){alert('Aceite a Política de Privacidade pra continuar.');return false;} const conta=state.valor,nova=Math.round(conta*0.15),economiaMes=conta-nova,ano=economiaMes*12,a3=economiaMes*36,a5=economiaMes*60; const msg='Olá, Sofia! Fiz a simulação no site da SolarOS.\n\n'+ '*Perfil:* '+SEGMENTO+'\n*Nome:* '+state.nome+'\n*WhatsApp:* '+state.whatsapp+'\n*Cidade:* '+state.cidade+'\n'+ '*Tipo de imóvel:* '+state.tipo+'\n*Faixa da conta:* '+state.faixa+'\n'+ '*Valor da conta:* R$ '+fmt(conta)+'\n*Estimativa com solar:* R$ '+fmt(nova)+'\n'+ '*Economia projetada:*\n• 1 ano: R$ '+fmt(ano)+'\n• 3 anos: R$ '+fmt(a3)+'\n• 5 anos: R$ '+fmt(a5)+'\n\nQuero falar com a Sofia sobre energia solar na minha casa.'; window.open('https://wa.me/'+WHATSAPP_DESTINO+'?text='+encodeURIComponent(msg),'_blank'); return false; }
+
+document.addEventListener('DOMContentLoaded',()=>{
+  applyCidade();
+  const wa=document.getElementById('f_whatsapp');
+  if(wa)wa.addEventListener('input',e=>{let v=e.target.value.replace(/\D/g,'').substring(0,11);if(v.length>0)v='('+v.substring(0,2)+(v.length>2?') '+v.substring(2):'');if(v.length>10)v=v.substring(0,10)+'-'+v.substring(10);if(v.length>14)v=v.substring(0,14)+v.substring(14,15);e.target.value=v;});
+  const vf=document.getElementById('f_valor');
+  if(vf)vf.addEventListener('input',e=>{let v=e.target.value.replace(/\D/g,'');if(!v){e.target.value='';return;}v=(parseInt(v)/100).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});e.target.value='R$ '+v;});
+  ['f_nome','f_whatsapp','f_cidade','f_valor'].forEach(id=>{const el=document.getElementById(id);if(el)el.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();if(id==='f_valor')calcular();else next();}});});
+});
+</script>
+</body>
+</html>

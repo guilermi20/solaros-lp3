@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Painéis solares em destaque">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb6f4"/><stop offset="1" stop-color="#dcefe4"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f5236"/><stop offset="1" stop-color="#05291a"/></linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fef08a"/><stop offset="1" stop-color="#facc15"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="640" cy="90" r="100" fill="#fde047" opacity="0.28"/>
+  <circle cx="640" cy="90" r="56" fill="url(#sun)"/>
+  <rect y="300" width="800" height="200" fill="#22c55e"/>
+  <rect y="300" width="800" height="22" fill="#16a34a"/>
+  <g transform="translate(40,180)">
+    <g transform="skewY(-9)">
+      <rect x="0" y="0" width="720" height="240" rx="10" fill="url(#panel)"/>
+      <g stroke="#4ade80" stroke-width="3" opacity="0.55"><line x1="144" y1="0" x2="144" y2="240"/><line x1="288" y1="0" x2="288" y2="240"/><line x1="432" y1="0" x2="432" y2="240"/><line x1="576" y1="0" x2="576" y2="240"/><line x1="0" y1="60" x2="720" y2="60"/><line x1="0" y1="120" x2="720" y2="120"/><line x1="0" y1="180" x2="720" y2="180"/></g>
+      <rect x="0" y="0" width="720" height="240" rx="10" fill="none" stroke="#05291a" stroke-width="9"/>
+      <polygon points="10,12 150,12 60,228 10,228" fill="#ffffff" opacity="0.10"/>
+    </g>
+  </g>
+</svg>

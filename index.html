@@ -239,6 +239,27 @@ footer .end a{color:var(--sun-2)}
 .privacy a{color:var(--green);text-decoration:underline}
 .privacy label{display:flex;gap:8px;align-items:flex-start;text-align:left;cursor:pointer}
 .privacy input{margin-top:2px;accent-color:var(--green)}
+
+/* ===== MOBILE RESPONSIVE HARDENING (aditivo — só afeta telas pequenas) ===== */
+img,svg,video{max-width:100%;height:auto}
+html,body{overflow-x:hidden;max-width:100%}
+@media(max-width:480px){
+  .wrap{padding:0 16px}
+  .nav .row{padding:8px 8px 8px 16px;gap:8px}
+  .brand{font-size:19px}
+  .nav .btn{padding:11px 15px;font-size:13px}
+  .hero .acts{width:100%}
+  .hero .acts .btn{width:100%;justify-content:center}
+  .cta{padding:70px 0}
+  .cta .acts{display:flex;flex-direction:column;width:100%}
+  .cta .acts .btn{width:100%;justify-content:center}
+  .wizard{padding:26px 18px}
+  .ba{gap:6px}
+  .bac{padding:12px}
+  .bac .v{font-size:18px}
+  .pbars{height:104px}
+  footer{padding:48px 0 24px}
+}
 </style>
 </head>
 <body>
